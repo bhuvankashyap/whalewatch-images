@@ -874,12 +874,26 @@
     "media_id": "2130321849662017738",
     "posted_at": "2026-12-08T15:21:23.350256+00:00"
   },
+  "2026-12-09:reel-trade": {
+    "entries": [
+      "PAYTM|SAIFIIIMAURITIUSCOLTD|SELL"
+    ],
+    "media_id": "17992457727093025",
+    "posted_at": "2026-12-09T16:58:27.487528+00:00"
+  },
   "2026-12-09:reel-trade2": {
     "entries": [
       "PAYTM|SAIFPARTNERSINDIAIVLTD|SELL"
     ],
     "media_id": "18182299876443198",
     "posted_at": "2026-12-09T15:20:44.725337+00:00"
+  },
+  "2026-12-09:x-reel-trade": {
+    "entries": [
+      "PAYTM|SAIFIIIMAURITIUSCOLTD|SELL"
+    ],
+    "media_id": "2130708670292119680",
+    "posted_at": "2026-12-09T16:58:28.553437+00:00"
   },
   "2026-12-09:x-reel-trade2": {
     "entries": [
