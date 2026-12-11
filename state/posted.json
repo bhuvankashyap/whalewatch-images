@@ -929,5 +929,19 @@
     ],
     "media_id": "2131046566316093795",
     "posted_at": "2026-12-10T15:21:09.559358+00:00"
+  },
+  "2026-12-11:reel-trade2": {
+    "entries": [
+      "SHADOWFAX|SMALLCAPWORLDFUNDINC|BUY"
+    ],
+    "media_id": "17921699130261710",
+    "posted_at": "2026-12-11T15:21:11.760996+00:00"
+  },
+  "2026-12-11:x-reel-trade2": {
+    "entries": [
+      "SHADOWFAX|SMALLCAPWORLDFUNDINC|BUY"
+    ],
+    "media_id": "2131408970279457048",
+    "posted_at": "2026-12-11T15:21:13.118854+00:00"
   }
 }
