@@ -930,12 +930,26 @@
     "media_id": "2131046566316093795",
     "posted_at": "2026-12-10T15:21:09.559358+00:00"
   },
+  "2026-12-11:reel-trade": {
+    "entries": [
+      "SHADOWFAX|QUALCOMMVENTURESLLC|SELL"
+    ],
+    "media_id": "18135627653503455",
+    "posted_at": "2026-12-11T16:57:25.941580+00:00"
+  },
   "2026-12-11:reel-trade2": {
     "entries": [
       "SHADOWFAX|SMALLCAPWORLDFUNDINC|BUY"
     ],
     "media_id": "17921699130261710",
     "posted_at": "2026-12-11T15:21:11.760996+00:00"
+  },
+  "2026-12-11:x-reel-trade": {
+    "entries": [
+      "SHADOWFAX|QUALCOMMVENTURESLLC|SELL"
+    ],
+    "media_id": "2131433187666497722",
+    "posted_at": "2026-12-11T16:57:26.972838+00:00"
   },
   "2026-12-11:x-reel-trade2": {
     "entries": [
