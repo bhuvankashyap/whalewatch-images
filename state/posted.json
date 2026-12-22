@@ -1126,12 +1126,26 @@
     "media_id": "2135032856137068965",
     "posted_at": "2026-12-21T15:21:14.839197+00:00"
   },
+  "2026-12-22:reel-trade": {
+    "entries": [
+      "SYRMA|SBIMUTUALFUND|BUY"
+    ],
+    "media_id": "17922129540518590",
+    "posted_at": "2026-12-22T17:06:42.193203+00:00"
+  },
   "2026-12-22:reel-trade2": {
     "entries": [
       "SYRMA|MODERNDIECASTINGLLP|SELL"
     ],
     "media_id": "18129982759923299",
     "posted_at": "2026-12-22T15:21:51.254055+00:00"
+  },
+  "2026-12-22:x-reel-trade": {
+    "entries": [
+      "SYRMA|SBIMUTUALFUND|BUY"
+    ],
+    "media_id": "2135421787479425405",
+    "posted_at": "2026-12-22T17:06:43.271927+00:00"
   },
   "2026-12-22:x-reel-trade2": {
     "entries": [
