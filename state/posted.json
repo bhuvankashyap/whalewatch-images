@@ -1238,12 +1238,26 @@
     "media_id": "2137575806729638374",
     "posted_at": "2026-12-28T15:46:01.485169+00:00"
   },
+  "2026-12-29:reel-trade": {
+    "entries": [
+      "STYLEBAAZA|SETUSECURITIESPVTLTD|BUY"
+    ],
+    "media_id": "18020008889993873",
+    "posted_at": "2026-12-29T16:58:13.454857+00:00"
+  },
   "2026-12-29:reel-trade2": {
     "entries": [
       "HUBTOWN|VENUSINVESTMENTSVCCVENUSSTELLARFUND|SELL"
     ],
     "media_id": "17920636194567774",
     "posted_at": "2026-12-29T15:20:45.636028+00:00"
+  },
+  "2026-12-29:x-reel-trade": {
+    "entries": [
+      "STYLEBAAZA|SETUSECURITIESPVTLTD|BUY"
+    ],
+    "media_id": "2137956368426627323",
+    "posted_at": "2026-12-29T16:58:14.418001+00:00"
   },
   "2026-12-29:x-reel-trade2": {
     "entries": [
